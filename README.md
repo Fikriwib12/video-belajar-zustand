@@ -1,1 +1,1 @@
-Link Deploy : https://reactjs-videobelajar-crud.vercel.app/
+Link Deploy : https://video-belajar-zustand.vercel.app/
